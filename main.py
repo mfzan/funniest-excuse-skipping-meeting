@@ -17,7 +17,7 @@ import sys
 # The entry line. One sentence, one breath, no throat-clearing.
 # Twist: the excuse meeting has already minuted my absence here.
 LINE = (
-    "Sorry, I can't make it \u2014 I'm stuck in a meeting about why I "
+    "I can't make it \u2014 I'm stuck in a meeting about why I "
     "keep missing meetings, and they've just minuted my absence from "
     "this one as an action item."
 )
